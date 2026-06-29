@@ -1,0 +1,14 @@
+/Users/rebikbasnet/Documents/Learn_dotnet/RPG_Game_Project/Hail/bin/Debug/net10.0/Hail
+/Users/rebikbasnet/Documents/Learn_dotnet/RPG_Game_Project/Hail/bin/Debug/net10.0/Hail.deps.json
+/Users/rebikbasnet/Documents/Learn_dotnet/RPG_Game_Project/Hail/bin/Debug/net10.0/Hail.runtimeconfig.json
+/Users/rebikbasnet/Documents/Learn_dotnet/RPG_Game_Project/Hail/bin/Debug/net10.0/Hail.dll
+/Users/rebikbasnet/Documents/Learn_dotnet/RPG_Game_Project/Hail/bin/Debug/net10.0/Hail.pdb
+/Users/rebikbasnet/Documents/Learn_dotnet/RPG_Game_Project/Hail/obj/Debug/net10.0/Hail.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rebikbasnet/Documents/Learn_dotnet/RPG_Game_Project/Hail/obj/Debug/net10.0/Hail.AssemblyInfoInputs.cache
+/Users/rebikbasnet/Documents/Learn_dotnet/RPG_Game_Project/Hail/obj/Debug/net10.0/Hail.AssemblyInfo.cs
+/Users/rebikbasnet/Documents/Learn_dotnet/RPG_Game_Project/Hail/obj/Debug/net10.0/Hail.csproj.CoreCompileInputs.cache
+/Users/rebikbasnet/Documents/Learn_dotnet/RPG_Game_Project/Hail/obj/Debug/net10.0/Hail.dll
+/Users/rebikbasnet/Documents/Learn_dotnet/RPG_Game_Project/Hail/obj/Debug/net10.0/refint/Hail.dll
+/Users/rebikbasnet/Documents/Learn_dotnet/RPG_Game_Project/Hail/obj/Debug/net10.0/Hail.pdb
+/Users/rebikbasnet/Documents/Learn_dotnet/RPG_Game_Project/Hail/obj/Debug/net10.0/Hail.genruntimeconfig.cache
+/Users/rebikbasnet/Documents/Learn_dotnet/RPG_Game_Project/Hail/obj/Debug/net10.0/ref/Hail.dll
